@@ -1,0 +1,458 @@
+[
+  {
+    "card_id": "insight_0",
+    "headline": "Shahid Afridi: sr insight",
+    "dek": "Specifically, Shahid Afridi has a sr of 136.05. This is notable compared to the baseline or peer group. This is based on a sample size of 2863 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_1",
+    "headline": "GJ Maxwell: sr insight",
+    "dek": "Specifically, GJ Maxwell has a sr of 124.12. This is notable compared to the baseline or peer group. This is based on a sample size of 2969 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_2",
+    "headline": "JC Buttler: sr insight",
+    "dek": "Specifically, JC Buttler has a sr of 115.65. This is notable compared to the baseline or peer group. This is based on a sample size of 4710 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_3",
+    "headline": "Tanzid Hasan: sr insight",
+    "dek": "Specifically, Tanzid Hasan has a sr of 106.36. This is notable compared to the baseline or peer group. This is based on a sample size of 708 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank",
+      "bd_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_4",
+    "headline": "Soumya Sarkar: sr insight",
+    "dek": "Specifically, Soumya Sarkar has a sr of 95.78. This is notable compared to the baseline or peer group. This is based on a sample size of 2296 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank",
+      "bd_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_5",
+    "headline": "AD Russell: sr insight",
+    "dek": "Specifically, AD Russell has a sr of 130.56. This is notable compared to the baseline or peer group. This is based on a sample size of 792 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_6",
+    "headline": "H Klaasen: sr insight",
+    "dek": "Specifically, H Klaasen has a sr of 116.74. This is notable compared to the baseline or peer group. This is based on a sample size of 1810 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_7",
+    "headline": "V Sehwag: sr insight",
+    "dek": "Specifically, V Sehwag has a sr of 106.52. This is notable compared to the baseline or peer group. This is based on a sample size of 5367 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_8",
+    "headline": "AB de Villiers: sr insight",
+    "dek": "Specifically, AB de Villiers has a sr of 101.14. This is notable compared to the baseline or peer group. This is based on a sample size of 9289 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_9",
+    "headline": "NLTC Perera: sr insight",
+    "dek": "Specifically, NLTC Perera has a sr of 112.82. This is notable compared to the baseline or peer group. This is based on a sample size of 1974 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_10",
+    "headline": "Sabbir Rahman: sr insight",
+    "dek": "Specifically, Sabbir Rahman has a sr of 93.25. This is notable compared to the baseline or peer group. This is based on a sample size of 1349 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank",
+      "bd_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_11",
+    "headline": "Shakib Al Hasan: sr insight",
+    "dek": "Specifically, Shakib Al Hasan has a sr of 83.56. This is notable compared to the baseline or peer group. This is based on a sample size of 7896 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank",
+      "bd_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_12",
+    "headline": "AC Gilchrist: sr insight",
+    "dek": "Specifically, AC Gilchrist has a sr of 105.21. This is notable compared to the baseline or peer group. This is based on a sample size of 4090 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_13",
+    "headline": "JJ Roy: sr insight",
+    "dek": "Specifically, JJ Roy has a sr of 105.36. This is notable compared to the baseline or peer group. This is based on a sample size of 4010 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_14",
+    "headline": "DA Miller: sr insight",
+    "dek": "Specifically, DA Miller has a sr of 103.88. This is notable compared to the baseline or peer group. This is based on a sample size of 4386 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_15",
+    "headline": "HH Pandya: sr insight",
+    "dek": "Specifically, HH Pandya has a sr of 111.33. This is notable compared to the baseline or peer group. This is based on a sample size of 1703 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_16",
+    "headline": "L Ronchi: sr insight",
+    "dek": "Specifically, L Ronchi has a sr of 114.31. This is notable compared to the baseline or peer group. This is based on a sample size of 1216 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_17",
+    "headline": "MA Leask: sr insight",
+    "dek": "Specifically, MA Leask has a sr of 113.24. This is notable compared to the baseline or peer group. This is based on a sample size of 1344 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_18",
+    "headline": "V Kohli: sr insight",
+    "dek": "Specifically, V Kohli has a sr of 93.69. This is notable compared to the baseline or peer group. This is based on a sample size of 15621 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_19",
+    "headline": "CL Tryon: sr insight",
+    "dek": "Specifically, CL Tryon has a sr of 108.93. This is notable compared to the baseline or peer group. This is based on a sample size of 1836 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_20",
+    "headline": "TM Head: sr insight",
+    "dek": "Specifically, TM Head has a sr of 105.01. This is notable compared to the baseline or peer group. This is based on a sample size of 2796 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_21",
+    "headline": "Mushfiqur Rahim: sr insight",
+    "dek": "Specifically, Mushfiqur Rahim has a sr of 80.88. This is notable compared to the baseline or peer group. This is based on a sample size of 8753 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank",
+      "bd_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_22",
+    "headline": "JM Bairstow: sr insight",
+    "dek": "Specifically, JM Bairstow has a sr of 102.12. This is notable compared to the baseline or peer group. This is based on a sample size of 3588 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_23",
+    "headline": "Q de Kock: sr insight",
+    "dek": "Specifically, Q de Kock has a sr of 96.75. This is notable compared to the baseline or peer group. This is based on a sample size of 7227 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_24",
+    "headline": "PD Salt: sr insight",
+    "dek": "Specifically, PD Salt has a sr of 114.99. This is notable compared to the baseline or peer group. This is based on a sample size of 847 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_25",
+    "headline": "DA Warner: sr insight",
+    "dek": "Specifically, DA Warner has a sr of 96.81. This is notable compared to the baseline or peer group. This is based on a sample size of 6803 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_26",
+    "headline": "Liton Das: sr insight",
+    "dek": "Specifically, Liton Das has a sr of 85.34. This is notable compared to the baseline or peer group. This is based on a sample size of 2796 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank",
+      "bd_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_27",
+    "headline": "AJ Healy: sr insight",
+    "dek": "Specifically, AJ Healy has a sr of 101.12. This is notable compared to the baseline or peer group. This is based on a sample size of 3294 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_28",
+    "headline": "RG Sharma: sr insight",
+    "dek": "Specifically, RG Sharma has a sr of 92.25. This is notable compared to the baseline or peer group. This is based on a sample size of 12274 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_29",
+    "headline": "Sharjeel Khan: sr insight",
+    "dek": "Specifically, Sharjeel Khan has a sr of 115.93. This is notable compared to the baseline or peer group. This is based on a sample size of 678 balls in this dataset.",
+    "evidence": "",
+    "caveat": "",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  }
+]

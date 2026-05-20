@@ -1,0 +1,453 @@
+[
+  {
+    "card_id": "insight_0",
+    "headline": "Shahid Afridi: sr insight",
+    "dek": "Specifically, Shahid Afridi has a sr of 136.05.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 2863 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_1",
+    "headline": "GJ Maxwell: sr insight",
+    "dek": "Specifically, GJ Maxwell has a sr of 124.12.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 2969 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_2",
+    "headline": "JC Buttler: sr insight",
+    "dek": "Specifically, JC Buttler has a sr of 115.65.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 4710 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_3",
+    "headline": "AD Russell: sr insight",
+    "dek": "Specifically, AD Russell has a sr of 130.56.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 792 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_4",
+    "headline": "V Sehwag: sr insight",
+    "dek": "Specifically, V Sehwag has a sr of 106.52.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 5367 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_5",
+    "headline": "AB de Villiers: sr insight",
+    "dek": "Specifically, AB de Villiers has a sr of 101.14.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 9289 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_6",
+    "headline": "H Klaasen: sr insight",
+    "dek": "Specifically, H Klaasen has a sr of 116.74.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 1810 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_7",
+    "headline": "AC Gilchrist: sr insight",
+    "dek": "Specifically, AC Gilchrist has a sr of 105.21.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 4090 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_8",
+    "headline": "JJ Roy: sr insight",
+    "dek": "Specifically, JJ Roy has a sr of 105.36.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 4010 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_9",
+    "headline": "OF Smith: sr insight",
+    "dek": "Specifically, OF Smith has a sr of 165.25.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 118 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_10",
+    "headline": "NLTC Perera: sr insight",
+    "dek": "Specifically, NLTC Perera has a sr of 112.82.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 1974 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_11",
+    "headline": "V Kohli: sr insight",
+    "dek": "Specifically, V Kohli has a sr of 93.69.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 15621 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_12",
+    "headline": "Rishad Hossain: sr insight",
+    "dek": "Specifically, Rishad Hossain has a sr of 148.28.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 116 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank",
+      "bd_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_13",
+    "headline": "DA Miller: sr insight",
+    "dek": "Specifically, DA Miller has a sr of 103.88.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 4386 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_14",
+    "headline": "HH Pandya: sr insight",
+    "dek": "Specifically, HH Pandya has a sr of 111.33.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 1703 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_15",
+    "headline": "Q de Kock: sr insight",
+    "dek": "Specifically, Q de Kock has a sr of 96.75.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 7227 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_16",
+    "headline": "TM Head: sr insight",
+    "dek": "Specifically, TM Head has a sr of 105.01.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 2796 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_17",
+    "headline": "MA Leask: sr insight",
+    "dek": "Specifically, MA Leask has a sr of 113.24.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 1344 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_18",
+    "headline": "RG Sharma: sr insight",
+    "dek": "Specifically, RG Sharma has a sr of 92.25.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 12274 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_19",
+    "headline": "DA Warner: sr insight",
+    "dek": "Specifically, DA Warner has a sr of 96.81.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 6803 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_20",
+    "headline": "L Ronchi: sr insight",
+    "dek": "Specifically, L Ronchi has a sr of 114.31.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 1216 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_21",
+    "headline": "JM Bairstow: sr insight",
+    "dek": "Specifically, JM Bairstow has a sr of 102.12.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 3588 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_22",
+    "headline": "CL Tryon: sr insight",
+    "dek": "Specifically, CL Tryon has a sr of 108.93.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 1836 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_23",
+    "headline": "AJ Healy: sr insight",
+    "dek": "Specifically, AJ Healy has a sr of 101.12.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 3294 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_24",
+    "headline": "BB McCullum: sr insight",
+    "dek": "Specifically, BB McCullum has a sr of 96.57.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 5313 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_25",
+    "headline": "PD Salt: sr insight",
+    "dek": "Specifically, PD Salt has a sr of 114.99.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 847 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_26",
+    "headline": "A Gardner: sr insight",
+    "dek": "Specifically, A Gardner has a sr of 107.51.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 1479 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_27",
+    "headline": "SK Raina: sr insight",
+    "dek": "Specifically, SK Raina has a sr of 93.79.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 5941 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_28",
+    "headline": "D Brevis: sr insight",
+    "dek": "Specifically, D Brevis has a sr of 143.40.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 159 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  },
+  {
+    "card_id": "insight_29",
+    "headline": "SO Hetmyer: sr insight",
+    "dek": "Specifically, SO Hetmyer has a sr of 108.47.",
+    "evidence": "This is notable compared to the baseline or peer group.",
+    "caveat": "This is based on a sample size of 1299 balls in this dataset.",
+    "facts_used": [
+      "player",
+      "metric",
+      "value",
+      "global_rank"
+    ],
+    "source_artifact": "insights_final_v4.parquet",
+    "source_query_id": "v4_engine"
+  }
+]

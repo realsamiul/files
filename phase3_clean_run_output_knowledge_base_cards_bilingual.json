@@ -1,0 +1,352 @@
+[
+  {
+    "english": "N Mlaba generates +0.055 action value per ball — #1 among batters with 200+ balls.",
+    "bangla": "[অনুবাদ পেন্ডিং] N Mlaba generates +0.055 action value per ball — #1 among batters with 200+ balls.",
+    "original_insight": "N Mlaba generates +0.055 action value per ball — #1 among batters with 200+ balls.",
+    "player": "N Mlaba",
+    "status": "fallback"
+  },
+  {
+    "english": "RL Haynes maintains a #1 rank in wicket threat (0.0008) among bowlers with 200+ balls.",
+    "bangla": "[অনুবাদ পেন্ডিং] RL Haynes maintains a #1 rank in wicket threat (0.0008) among bowlers with 200+ balls.",
+    "original_insight": "RL Haynes maintains a #1 rank in wicket threat (0.0008) among bowlers with 200+ balls.",
+    "player": "RL Haynes",
+    "status": "fallback"
+  },
+  {
+    "english": "LC Pearson maintains a #2 rank in wicket threat (0.0007) among bowlers with 200+ balls.",
+    "bangla": "[অনুবাদ পেন্ডিং] LC Pearson maintains a #2 rank in wicket threat (0.0007) among bowlers with 200+ balls.",
+    "original_insight": "LC Pearson maintains a #2 rank in wicket threat (0.0007) among bowlers with 200+ balls.",
+    "player": "LC Pearson",
+    "status": "fallback"
+  },
+  {
+    "english": "N Pradeep generates +0.049 action value per ball — #2 among batters with 200+ balls.",
+    "bangla": "[অনুবাদ পেন্ডিং] N Pradeep generates +0.049 action value per ball — #2 among batters with 200+ balls.",
+    "original_insight": "N Pradeep generates +0.049 action value per ball — #2 among batters with 200+ balls.",
+    "player": "N Pradeep",
+    "status": "fallback"
+  },
+  {
+    "english": "ST Gabriel generates +0.047 action value per ball — #5 among batters with 200+ balls.",
+    "bangla": "[অনুবাদ পেন্ডিং] ST Gabriel generates +0.047 action value per ball — #5 among batters with 200+ balls.",
+    "original_insight": "ST Gabriel generates +0.047 action value per ball — #5 among batters with 200+ balls.",
+    "player": "ST Gabriel",
+    "status": "fallback"
+  },
+  {
+    "english": "PA van Meekeren generates +0.048 action value per ball — #3 among batters with 200+ balls.",
+    "bangla": "[অনুবাদ পেন্ডিং] PA van Meekeren generates +0.048 action value per ball — #3 among batters with 200+ balls.",
+    "original_insight": "PA van Meekeren generates +0.048 action value per ball — #3 among batters with 200+ balls.",
+    "player": "PA van Meekeren",
+    "status": "fallback"
+  },
+  {
+    "english": "CS Martin generates +0.047 action value per ball — #4 among batters with 200+ balls.",
+    "bangla": "[অনুবাদ পেন্ডিং] CS Martin generates +0.047 action value per ball — #4 among batters with 200+ balls.",
+    "original_insight": "CS Martin generates +0.047 action value per ball — #4 among batters with 200+ balls.",
+    "player": "CS Martin",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 60+ middle economy balls, PL Harris ranks #10 in economy (2.6).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 60+ middle economy balls, PL Harris ranks #10 in economy (2.6).",
+    "original_insight": "Among ODI players with 60+ middle economy balls, PL Harris ranks #10 in economy (2.6).",
+    "player": "PL Harris",
+    "status": "fallback"
+  },
+  {
+    "english": "J Little generates +0.047 action value per ball — #6 among batters with 200+ balls.",
+    "bangla": "[অনুবাদ পেন্ডিং] J Little generates +0.047 action value per ball — #6 among batters with 200+ balls.",
+    "original_insight": "J Little generates +0.047 action value per ball — #6 among batters with 200+ balls.",
+    "player": "J Little",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 60+ powerplay economy balls, S Dharnidharka ranks #10 in economy (2.5).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 60+ powerplay economy balls, S Dharnidharka ranks #10 in economy (2.5).",
+    "original_insight": "Among ODI players with 60+ powerplay economy balls, S Dharnidharka ranks #10 in economy (2.5).",
+    "player": "S Dharnidharka",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 60+ middle economy balls, Anshuman Rath ranks #8 in economy (2.5).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 60+ middle economy balls, Anshuman Rath ranks #8 in economy (2.5).",
+    "original_insight": "Among ODI players with 60+ middle economy balls, Anshuman Rath ranks #8 in economy (2.5).",
+    "player": "Anshuman Rath",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 100+ powerplay SR balls, JL Smith ranks #1 in SR (130.0).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 100+ powerplay SR balls, JL Smith ranks #1 in SR (130.0).",
+    "original_insight": "Among ODI players with 100+ powerplay SR balls, JL Smith ranks #1 in SR (130.0).",
+    "player": "JL Smith",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 60+ middle economy balls, Wasim Akram ranks #7 in economy (2.5).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 60+ middle economy balls, Wasim Akram ranks #7 in economy (2.5).",
+    "original_insight": "Among ODI players with 60+ middle economy balls, Wasim Akram ranks #7 in economy (2.5).",
+    "player": "Wasim Akram",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 100+ middle SR balls, D Brevis ranks #1 in SR (138.1).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 100+ middle SR balls, D Brevis ranks #1 in SR (138.1).",
+    "original_insight": "Among ODI players with 100+ middle SR balls, D Brevis ranks #1 in SR (138.1).",
+    "player": "D Brevis",
+    "status": "fallback"
+  },
+  {
+    "english": "Among T20 players with 60+ powerplay SR balls, Mehboob Ali ranks #1 in SR (214.0).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among T20 players with 60+ powerplay SR balls, Mehboob Ali ranks #1 in SR (214.0).",
+    "original_insight": "Among T20 players with 60+ powerplay SR balls, Mehboob Ali ranks #1 in SR (214.0).",
+    "player": "Mehboob Ali",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 100+ death SR balls, Q de Kock ranks #1 in SR (216.3).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 100+ death SR balls, Q de Kock ranks #1 in SR (216.3).",
+    "original_insight": "Among ODI players with 100+ death SR balls, Q de Kock ranks #1 in SR (216.3).",
+    "player": "Q de Kock",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 60+ death economy balls, WK McCallan ranks #9 in economy (3.8).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 60+ death economy balls, WK McCallan ranks #9 in economy (3.8).",
+    "original_insight": "Among ODI players with 60+ death economy balls, WK McCallan ranks #9 in economy (3.8).",
+    "player": "WK McCallan",
+    "status": "fallback"
+  },
+  {
+    "english": "Among T20 players with 60+ death SR balls, Hamza Dar ranks #1 in SR (237.0).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among T20 players with 60+ death SR balls, Hamza Dar ranks #1 in SR (237.0).",
+    "original_insight": "Among T20 players with 60+ death SR balls, Hamza Dar ranks #1 in SR (237.0).",
+    "player": "Hamza Dar",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 100+ powerplay SR balls, JM Davison ranks #3 in SR (124.5).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 100+ powerplay SR balls, JM Davison ranks #3 in SR (124.5).",
+    "original_insight": "Among ODI players with 100+ powerplay SR balls, JM Davison ranks #3 in SR (124.5).",
+    "player": "JM Davison",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 60+ powerplay economy balls, AM Peterson ranks #9 in economy (2.3).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 60+ powerplay economy balls, AM Peterson ranks #9 in economy (2.3).",
+    "original_insight": "Among ODI players with 60+ powerplay economy balls, AM Peterson ranks #9 in economy (2.3).",
+    "player": "AM Peterson",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 60+ death economy balls, PL Harris ranks #10 in economy (3.8).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 60+ death economy balls, PL Harris ranks #10 in economy (3.8).",
+    "original_insight": "Among ODI players with 60+ death economy balls, PL Harris ranks #10 in economy (3.8).",
+    "player": "PL Harris",
+    "status": "fallback"
+  },
+  {
+    "english": "MM Patel generates +0.043 action value per ball — #7 among batters with 200+ balls.",
+    "bangla": "[অনুবাদ পেন্ডিং] MM Patel generates +0.043 action value per ball — #7 among batters with 200+ balls.",
+    "original_insight": "MM Patel generates +0.043 action value per ball — #7 among batters with 200+ balls.",
+    "player": "MM Patel",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 100+ powerplay SR balls, Shahid Afridi ranks #4 in SR (124.0).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 100+ powerplay SR balls, Shahid Afridi ranks #4 in SR (124.0).",
+    "original_insight": "Among ODI players with 100+ powerplay SR balls, Shahid Afridi ranks #4 in SR (124.0).",
+    "player": "Shahid Afridi",
+    "status": "fallback"
+  },
+  {
+    "english": "Among T20 players with 60+ powerplay SR balls, Musaddiq Ahmed ranks #2 in SR (203.9).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among T20 players with 60+ powerplay SR balls, Musaddiq Ahmed ranks #2 in SR (203.9).",
+    "original_insight": "Among T20 players with 60+ powerplay SR balls, Musaddiq Ahmed ranks #2 in SR (203.9).",
+    "player": "Musaddiq Ahmed",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 60+ middle economy balls, KE Pike ranks #9 in economy (2.5).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 60+ middle economy balls, KE Pike ranks #9 in economy (2.5).",
+    "original_insight": "Among ODI players with 60+ middle economy balls, KE Pike ranks #9 in economy (2.5).",
+    "player": "KE Pike",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 100+ powerplay SR balls, Maaz Sadaqat ranks #2 in SR (126.2).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 100+ powerplay SR balls, Maaz Sadaqat ranks #2 in SR (126.2).",
+    "original_insight": "Among ODI players with 100+ powerplay SR balls, Maaz Sadaqat ranks #2 in SR (126.2).",
+    "player": "Maaz Sadaqat",
+    "status": "fallback"
+  },
+  {
+    "english": "O Kamchomphu generates +0.042 action value per ball — #8 among batters with 200+ balls.",
+    "bangla": "[অনুবাদ পেন্ডিং] O Kamchomphu generates +0.042 action value per ball — #8 among batters with 200+ balls.",
+    "original_insight": "O Kamchomphu generates +0.042 action value per ball — #8 among batters with 200+ balls.",
+    "player": "O Kamchomphu",
+    "status": "fallback"
+  },
+  {
+    "english": "Among T20 players with 40+ death economy balls, P Chilongia ranks #10 in economy (3.4).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among T20 players with 40+ death economy balls, P Chilongia ranks #10 in economy (3.4).",
+    "original_insight": "Among T20 players with 40+ death economy balls, P Chilongia ranks #10 in economy (3.4).",
+    "player": "P Chilongia",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 60+ powerplay economy balls, RJ Peterson ranks #7 in economy (2.2).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 60+ powerplay economy balls, RJ Peterson ranks #7 in economy (2.2).",
+    "original_insight": "Among ODI players with 60+ powerplay economy balls, RJ Peterson ranks #7 in economy (2.2).",
+    "player": "RJ Peterson",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 60+ middle economy balls, Ammar Khalid ranks #6 in economy (2.4).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 60+ middle economy balls, Ammar Khalid ranks #6 in economy (2.4).",
+    "original_insight": "Among ODI players with 60+ middle economy balls, Ammar Khalid ranks #6 in economy (2.4).",
+    "player": "Ammar Khalid",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 100+ middle SR balls, Sharjeel Khan ranks #2 in SR (131.1).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 100+ middle SR balls, Sharjeel Khan ranks #2 in SR (131.1).",
+    "original_insight": "Among ODI players with 100+ middle SR balls, Sharjeel Khan ranks #2 in SR (131.1).",
+    "player": "Sharjeel Khan",
+    "status": "fallback"
+  },
+  {
+    "english": "Among T20 players with 40+ death economy balls, Damini Ramesh ranks #8 in economy (3.3).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among T20 players with 40+ death economy balls, Damini Ramesh ranks #8 in economy (3.3).",
+    "original_insight": "Among T20 players with 40+ death economy balls, Damini Ramesh ranks #8 in economy (3.3).",
+    "player": "Damini Ramesh",
+    "status": "fallback"
+  },
+  {
+    "english": "Among T20 players with 40+ death economy balls, L Jie ranks #9 in economy (3.3).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among T20 players with 40+ death economy balls, L Jie ranks #9 in economy (3.3).",
+    "original_insight": "Among T20 players with 40+ death economy balls, L Jie ranks #9 in economy (3.3).",
+    "player": "L Jie",
+    "status": "fallback"
+  },
+  {
+    "english": "Nadeem Ahmed generates +0.042 action value per ball — #9 among batters with 200+ balls.",
+    "bangla": "[অনুবাদ পেন্ডিং] Nadeem Ahmed generates +0.042 action value per ball — #9 among batters with 200+ balls.",
+    "original_insight": "Nadeem Ahmed generates +0.042 action value per ball — #9 among batters with 200+ balls.",
+    "player": "Nadeem Ahmed",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 60+ middle economy balls, SL Pujare ranks #5 in economy (2.2).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 60+ middle economy balls, SL Pujare ranks #5 in economy (2.2).",
+    "original_insight": "Among ODI players with 60+ middle economy balls, SL Pujare ranks #5 in economy (2.2).",
+    "player": "SL Pujare",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 60+ death economy balls, Ehsan Khan ranks #8 in economy (3.7).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 60+ death economy balls, Ehsan Khan ranks #8 in economy (3.7).",
+    "original_insight": "Among ODI players with 60+ death economy balls, Ehsan Khan ranks #8 in economy (3.7).",
+    "player": "Ehsan Khan",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 60+ death economy balls, EN Lynch ranks #7 in economy (3.6).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 60+ death economy balls, EN Lynch ranks #7 in economy (3.6).",
+    "original_insight": "Among ODI players with 60+ death economy balls, EN Lynch ranks #7 in economy (3.6).",
+    "player": "EN Lynch",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 60+ powerplay economy balls, WF Stelling ranks #4 in economy (2.0).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 60+ powerplay economy balls, WF Stelling ranks #4 in economy (2.0).",
+    "original_insight": "Among ODI players with 60+ powerplay economy balls, WF Stelling ranks #4 in economy (2.0).",
+    "player": "WF Stelling",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 60+ powerplay economy balls, NM Meepage ranks #6 in economy (2.1).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 60+ powerplay economy balls, NM Meepage ranks #6 in economy (2.1).",
+    "original_insight": "Among ODI players with 60+ powerplay economy balls, NM Meepage ranks #6 in economy (2.1).",
+    "player": "NM Meepage",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 60+ powerplay economy balls, A Sharma ranks #5 in economy (2.0).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 60+ powerplay economy balls, A Sharma ranks #5 in economy (2.0).",
+    "original_insight": "Among ODI players with 60+ powerplay economy balls, A Sharma ranks #5 in economy (2.0).",
+    "player": "A Sharma",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 60+ powerplay economy balls, AE Smith ranks #8 in economy (2.2).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 60+ powerplay economy balls, AE Smith ranks #8 in economy (2.2).",
+    "original_insight": "Among ODI players with 60+ powerplay economy balls, AE Smith ranks #8 in economy (2.2).",
+    "player": "AE Smith",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 60+ death economy balls, T van der Gugten ranks #6 in economy (3.6).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 60+ death economy balls, T van der Gugten ranks #6 in economy (3.6).",
+    "original_insight": "Among ODI players with 60+ death economy balls, T van der Gugten ranks #6 in economy (3.6).",
+    "player": "T van der Gugten",
+    "status": "fallback"
+  },
+  {
+    "english": "Among T20 players with 40+ death economy balls, R Haiong ranks #7 in economy (2.9).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among T20 players with 40+ death economy balls, R Haiong ranks #7 in economy (2.9).",
+    "original_insight": "Among T20 players with 40+ death economy balls, R Haiong ranks #7 in economy (2.9).",
+    "player": "R Haiong",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 60+ death economy balls, KD Shah ranks #5 in economy (3.6).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 60+ death economy balls, KD Shah ranks #5 in economy (3.6).",
+    "original_insight": "Among ODI players with 60+ death economy balls, KD Shah ranks #5 in economy (3.6).",
+    "player": "KD Shah",
+    "status": "fallback"
+  },
+  {
+    "english": "CD Collymore generates +0.038 action value per ball — #11 among batters with 200+ balls.",
+    "bangla": "[অনুবাদ পেন্ডিং] CD Collymore generates +0.038 action value per ball — #11 among batters with 200+ balls.",
+    "original_insight": "CD Collymore generates +0.038 action value per ball — #11 among batters with 200+ balls.",
+    "player": "CD Collymore",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 60+ powerplay economy balls, Haider Ali ranks #3 in economy (1.9).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 60+ powerplay economy balls, Haider Ali ranks #3 in economy (1.9).",
+    "original_insight": "Among ODI players with 60+ powerplay economy balls, Haider Ali ranks #3 in economy (1.9).",
+    "player": "Haider Ali",
+    "status": "fallback"
+  },
+  {
+    "english": "A Nehra generates +0.038 action value per ball — #10 among batters with 200+ balls.",
+    "bangla": "[অনুবাদ পেন্ডিং] A Nehra generates +0.038 action value per ball — #10 among batters with 200+ balls.",
+    "original_insight": "A Nehra generates +0.038 action value per ball — #10 among batters with 200+ balls.",
+    "player": "A Nehra",
+    "status": "fallback"
+  },
+  {
+    "english": "Among ODI players with 60+ middle economy balls, SM Benade ranks #4 in economy (1.9).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among ODI players with 60+ middle economy balls, SM Benade ranks #4 in economy (1.9).",
+    "original_insight": "Among ODI players with 60+ middle economy balls, SM Benade ranks #4 in economy (1.9).",
+    "player": "SM Benade",
+    "status": "fallback"
+  },
+  {
+    "english": "KV Morea generates +0.038 action value per ball — #12 among batters with 200+ balls.",
+    "bangla": "[অনুবাদ পেন্ডিং] KV Morea generates +0.038 action value per ball — #12 among batters with 200+ balls.",
+    "original_insight": "KV Morea generates +0.038 action value per ball — #12 among batters with 200+ balls.",
+    "player": "KV Morea",
+    "status": "fallback"
+  },
+  {
+    "english": "Among T20 players with 40+ death economy balls, L Anyait ranks #6 in economy (2.6).",
+    "bangla": "[অনুবাদ পেন্ডিং] Among T20 players with 40+ death economy balls, L Anyait ranks #6 in economy (2.6).",
+    "original_insight": "Among T20 players with 40+ death economy balls, L Anyait ranks #6 in economy (2.6).",
+    "player": "L Anyait",
+    "status": "fallback"
+  }
+]
